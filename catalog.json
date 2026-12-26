@@ -1,0 +1,401 @@
+{
+  "snapshot_date": "2026-12-26",
+  "public_catalog_entries": 59,
+  "bundled_entries": 3,
+  "notes": "Public upstream catalogue. Branch references may move; full hashes identify specified source commits. No personal backup, system skill, credentials, app settings, copyrighted third-party music, design work or private documents.",
+  "groups": [
+    {
+      "id": "layout",
+      "title": "Layout Logic — layout and visual hierarchy",
+      "repository": "Mtx20050731/layout-logic",
+      "ref": "9db36c7cec9bba26154e9ab84cbc1f9309974117",
+      "skills": [
+        {
+          "name": "layout-logic",
+          "path": "skills/layout-logic"
+        }
+      ],
+      "notes": "",
+      "bundled": true,
+      "manual": false
+    },
+    {
+      "id": "typography",
+      "title": "Practical Typography — editorial typography",
+      "repository": "danium/practicaltypography",
+      "ref": "dc7c25f5a4485c5b06586480d552ce134888b6fb",
+      "skills": [
+        {
+          "name": "typography",
+          "path": "skills/typography"
+        }
+      ],
+      "notes": "",
+      "bundled": true,
+      "manual": false
+    },
+    {
+      "id": "psd",
+      "title": "PSD Layer Extractor — layered PSD assembly",
+      "repository": "JongLeePc/gpt-image2-layered-psd",
+      "ref": "9ec94e8760b54c77cf7f94315db2eef7ef3aabfa",
+      "skills": [
+        {
+          "name": "psd-layer-extractor",
+          "path": "."
+        }
+      ],
+      "notes": "Bundled MIT derivative: paid APIs default OFF; no credential-file auto-loading or auto-deletion. Local offline assembly verified; real semantic decomposition is not verified and may cost money.",
+      "bundled": true,
+      "manual": false
+    },
+    {
+      "id": "canvas",
+      "title": "Canvas Design — visual concepts",
+      "repository": "anthropics/skills",
+      "ref": "main",
+      "skills": [
+        {
+          "name": "canvas-design",
+          "path": "skills/canvas-design"
+        }
+      ],
+      "notes": "Review font licenses; branch not the exact installed snapshot.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "photoshop",
+      "title": "Photoshop UXP — scripted local editing",
+      "repository": "LissaGreense/photoshop-uxp",
+      "ref": "main",
+      "skills": [
+        {
+          "name": "photoshop-uxp",
+          "path": "photoshop-uxp"
+        }
+      ],
+      "notes": "Source-only; verify upstream license and installed Photoshop version.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "fonts",
+      "title": "Font Maker — prototype font generation",
+      "repository": "ali-abassi/font-maker-skill",
+      "ref": "main",
+      "skills": [
+        {
+          "name": "font-maker",
+          "path": "."
+        }
+      ],
+      "notes": "Requires Python and Potrace for compilation; not a finished CJK font system.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "visual",
+      "title": "Visual Communication Design — composition, VI, color, type",
+      "repository": "shangliny10-lab/visual-communication-design-skills",
+      "ref": "master",
+      "skills": [
+        {
+          "name": "brand-identity",
+          "path": "brand-identity"
+        },
+        {
+          "name": "color-palette-design",
+          "path": "color-palette-design"
+        },
+        {
+          "name": "poster-design",
+          "path": "poster-design"
+        },
+        {
+          "name": "typography-layout",
+          "path": "typography-layout"
+        }
+      ],
+      "notes": "Source-only; some reference links are not present in the source.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "packaging",
+      "title": "Packaging Design — production guidance",
+      "repository": "roohe/agentic-super-skills",
+      "ref": "master",
+      "skills": [
+        {
+          "name": "alterlab-vcd-packaging",
+          "path": "skills_library/alterlab-vcd-packaging"
+        }
+      ],
+      "notes": "Confirm actual dimensions, dieline and regulations with the producer.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "print",
+      "title": "Print Layout — prepress checklist",
+      "repository": "SkillMedev/skills",
+      "ref": "97a13607d669157a4a16d5ba79b77f208319f7b9",
+      "skills": [
+        {
+          "name": "print-layout",
+          "path": "skills/print-layout"
+        }
+      ],
+      "notes": "Confirm actual printer specification and ICC profile.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "blender-pro",
+      "title": "Blender professional workflow (30 skills)",
+      "repository": "RobLe3/cc-blender-skill",
+      "ref": "a2634b588e80265e796aa53f8ab178d75105c2af",
+      "skills": [
+        {
+          "name": "animation-quality-gate",
+          "path": "plugin/skills/animation-quality-gate"
+        },
+        {
+          "name": "atlas-uv-fitting",
+          "path": "plugin/skills/atlas-uv-fitting"
+        },
+        {
+          "name": "blender-animation",
+          "path": "plugin/skills/blender-animation"
+        },
+        {
+          "name": "blender-cameras",
+          "path": "plugin/skills/blender-cameras"
+        },
+        {
+          "name": "blender-export",
+          "path": "plugin/skills/blender-export"
+        },
+        {
+          "name": "blender-lighting",
+          "path": "plugin/skills/blender-lighting"
+        },
+        {
+          "name": "blender-materials",
+          "path": "plugin/skills/blender-materials"
+        },
+        {
+          "name": "blender-modeling",
+          "path": "plugin/skills/blender-modeling"
+        },
+        {
+          "name": "blender-pro-workflow",
+          "path": "plugin/skills/blender-pro-workflow"
+        },
+        {
+          "name": "blender-rendering",
+          "path": "plugin/skills/blender-rendering"
+        },
+        {
+          "name": "blender-skill-harmonizer",
+          "path": "plugin/skills/blender-skill-harmonizer"
+        },
+        {
+          "name": "blender-uv-texturing",
+          "path": "plugin/skills/blender-uv-texturing"
+        },
+        {
+          "name": "closed-surface-uv-coverage",
+          "path": "plugin/skills/closed-surface-uv-coverage"
+        },
+        {
+          "name": "contour-to-mesh",
+          "path": "plugin/skills/contour-to-mesh"
+        },
+        {
+          "name": "fit-repair-optimizer",
+          "path": "plugin/skills/fit-repair-optimizer"
+        },
+        {
+          "name": "landmark-fit-repair",
+          "path": "plugin/skills/landmark-fit-repair"
+        },
+        {
+          "name": "mascot-logo-reconstruction",
+          "path": "plugin/skills/mascot-logo-reconstruction"
+        },
+        {
+          "name": "multiview-constraint-solver",
+          "path": "plugin/skills/multiview-constraint-solver"
+        },
+        {
+          "name": "multiview-fit-loop",
+          "path": "plugin/skills/multiview-fit-loop"
+        },
+        {
+          "name": "orbital-hud-motion",
+          "path": "plugin/skills/orbital-hud-motion"
+        },
+        {
+          "name": "orthographic-registration",
+          "path": "plugin/skills/orthographic-registration"
+        },
+        {
+          "name": "quality-refinement-autoloop",
+          "path": "plugin/skills/quality-refinement-autoloop"
+        },
+        {
+          "name": "reference-analysis-validator",
+          "path": "plugin/skills/reference-analysis-validator"
+        },
+        {
+          "name": "reference-look-calibration",
+          "path": "plugin/skills/reference-look-calibration"
+        },
+        {
+          "name": "reference-to-3d",
+          "path": "plugin/skills/reference-to-3d"
+        },
+        {
+          "name": "source-part-segmentation",
+          "path": "plugin/skills/source-part-segmentation"
+        },
+        {
+          "name": "text-to-blender",
+          "path": "plugin/skills/text-to-blender"
+        },
+        {
+          "name": "texture-driven-mesh-fitting",
+          "path": "plugin/skills/texture-driven-mesh-fitting"
+        },
+        {
+          "name": "texture-state-animation",
+          "path": "plugin/skills/texture-state-animation"
+        },
+        {
+          "name": "wireframe-to-3d",
+          "path": "plugin/skills/wireframe-to-3d"
+        }
+      ],
+      "notes": "Use one compatible Blender MCP, not competing bridges. Examples/media not bundled.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "blender-studio",
+      "title": "Blender Studio — product mockups",
+      "repository": "shadowtor/blender-studio",
+      "ref": "54f5968bd465b945eb015d224aab8b61b69b64fb",
+      "skills": [
+        {
+          "name": "blender-studio",
+          "path": "skills/blender-studio"
+        }
+      ],
+      "notes": "Requires a compatible local Blender and MCP.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "create-3d",
+      "title": "Create 3D Model — reference-based modeling",
+      "repository": "CheshireJCat/create-3d-model-skill",
+      "ref": "df175e38106687c6b872d0c88ca527d674ee5d2f",
+      "skills": [
+        {
+          "name": "create-3d-model",
+          "path": "skills/create-3d-model"
+        }
+      ],
+      "notes": "Validate real-world geometry, texture fit and output format.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "remotion",
+      "title": "Remotion — official video skills",
+      "repository": "remotion-dev/skills",
+      "ref": "main",
+      "skills": [
+        {
+          "name": "remotion-best-practices",
+          "path": "skills/remotion-best-practices"
+        },
+        {
+          "name": "remotion-captions",
+          "path": "skills/remotion-captions"
+        },
+        {
+          "name": "remotion-create",
+          "path": "skills/remotion-create"
+        },
+        {
+          "name": "remotion-docs",
+          "path": "skills/remotion-docs"
+        },
+        {
+          "name": "remotion-elements",
+          "path": "skills/remotion-elements"
+        },
+        {
+          "name": "remotion-interactivity",
+          "path": "skills/remotion-interactivity"
+        },
+        {
+          "name": "remotion-license",
+          "path": "skills/remotion-license"
+        },
+        {
+          "name": "remotion-maps",
+          "path": "skills/remotion-maps"
+        },
+        {
+          "name": "remotion-markup",
+          "path": "skills/remotion-markup"
+        },
+        {
+          "name": "remotion-multimedia",
+          "path": "skills/remotion-multimedia"
+        },
+        {
+          "name": "remotion-render",
+          "path": "skills/remotion-render"
+        },
+        {
+          "name": "remotion-saas",
+          "path": "skills/remotion-saas"
+        },
+        {
+          "name": "remotion-studio",
+          "path": "skills/remotion-studio"
+        },
+        {
+          "name": "remotion-upgrade",
+          "path": "skills/remotion-upgrade"
+        }
+      ],
+      "notes": "Agent skills only; project dependencies, commercial licensing, output rendering separately verified.",
+      "bundled": false,
+      "manual": false
+    },
+    {
+      "id": "shotcraft",
+      "title": "Video Shotcraft — storyboarding and motion design",
+      "repository": "Vincentwei1021/video-shotcraft",
+      "ref": "main",
+      "skills": [
+        {
+          "name": "video-shotcraft",
+          "path": "."
+        }
+      ],
+      "notes": "Manual/source-only. Use only source code and appropriately licensed assets; no bundled or unverified third-party music or videos.",
+      "bundled": false,
+      "manual": true
+    }
+  ],
+  "host_builtins": [
+    "hatch-pet: host-provided/locally installed, omitted from public package; use supported vendor installation."
+  ]
+}
